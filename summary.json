@@ -1,0 +1,139 @@
+{
+  "checkedAt": "11 Dec 2026, 23:54",
+  "lines": [
+    {
+      "id": "district",
+      "name": "District",
+      "statuses": [
+        {
+          "severity": 9,
+          "description": "Minor Delays",
+          "reason": "District Line: Minor delays between Earl's Court and Wimbledon due to train cancellations. GOOD SERVICE on the rest of the line. "
+        }
+      ]
+    },
+    {
+      "id": "suffragette",
+      "name": "Suffragette",
+      "statuses": [
+        {
+          "severity": 10,
+          "description": "Good Service",
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "id": "c2c",
+      "name": "c2c",
+      "statuses": [
+        {
+          "severity": 10,
+          "description": "Good Service",
+          "reason": ""
+        }
+      ]
+    }
+  ],
+  "results": [
+    {
+      "name": "auto (time of day)",
+      "hash": "",
+      "finished": true,
+      "question": "IS MY JOURNEY TO OCKENDON FUCKED?",
+      "answer": "MISSED IT",
+      "sub": "Missed it. The next train isn't until 05:32, which is about 5½ hours away. Kebab, then a cab.",
+      "planB": "First way there: the 05:32, getting in at 06:22.",
+      "dirNote": "Auto: it's after 1pm, so heading home",
+      "route": "Woodgrange Park\nSuffragette ›\nRunning fine\nBarking\nc2c ›\nRunning fine\nOckendon",
+      "journeys": "05:21\nin 5h 28m\nwalk 11m\n›\nElizabeth line\n›\nJubilee\n›\nc2c\narr 06:22\n61 min\n\nMANOR PARK STATION: Please travel in the front 7 coaches if alighting at this station (customers with buggies should travel in the front fo… Details ›",
+      "live": "Suffragette\nWoodgrange Park to Barking\nBarking Riverside · Platform 2\n6 min\nc2c\nBarking to Ockendon\n\nNational Rail live departures ↗",
+      "netsum": "16 good\n3 with delays\n1 severe or suspended\nTap a count to see just those lines",
+      "whatWentWrong": "",
+      "errors": [],
+      "tfl": [
+        "200 /StopPoint/Search/Woodgrange%20Park?modes=national-rail,overground,tube,elizabeth-line,dlr&maxResults=8",
+        "200 /Line/Mode/national-rail,tube,overground,elizabeth-line,dlr/Status",
+        "200 /StopPoint/Search/Ockendon?modes=national-rail,overground,tube,elizabeth-line,dlr&maxResults=8",
+        "200 /Journey/JourneyResults/910GWDGRNPK/to/910GOCKENDN?mode=national-rail,overground,tube,elizabeth-line,dlr,walking&timeIs=Departing",
+        "200 /Line/suffragette/Arrivals"
+      ],
+      "screenshot": "auto-time-of-day-.png"
+    },
+    {
+      "name": "to Woodgrange Park",
+      "hash": "#to-woodgrange",
+      "finished": true,
+      "question": "IS MY JOURNEY TO WOODGRANGE PARK FUCKED?",
+      "answer": "NAH MATE",
+      "sub": "Smooth as you like. Nothing's broken. Get moving.",
+      "planB": "",
+      "dirNote": "You picked this direction",
+      "route": "Ockendon\nc2c ›\nRunning fine\nBarking\nSuffragette ›\nRunning fine\nWoodgrange Park",
+      "journeys": "23:58\nin 5 min\nc2c\n›\nJubilee\n›\nElizabeth line\n›\nwalk 11m\narr 00:58\n60 min\n\nJubilee Line: Minor delays due to train cancellations. Details ›\n\n04:55\nin 5h 2m\nc2c\n›\nJubilee\n›\nElizabeth line\n›\nwalk 11m\narr 06:04\n69 min\n\nMANOR PARK STATION: Please travel in the front 7 coaches if alighting at this station (customers with buggies should travel in the front fo… Details ›",
+      "live": "Suffragette\nBarking to Woodgrange Park\n\nNo trains showing right now.\n\nc2c\nOckendon to Barking\n\nNational Rail live departures ↗",
+      "netsum": "16 good\n3 with delays\n1 severe or suspended\nTap a count to see just those lines",
+      "whatWentWrong": "",
+      "errors": [],
+      "tfl": [
+        "200 /Line/Mode/national-rail,tube,overground,elizabeth-line,dlr/Status",
+        "200 /StopPoint/Search/Ockendon?modes=national-rail,overground,tube,elizabeth-line,dlr&maxResults=8",
+        "200 /StopPoint/Search/Woodgrange%20Park?modes=national-rail,overground,tube,elizabeth-line,dlr&maxResults=8",
+        "200 /Journey/JourneyResults/910GOCKENDN/to/910GWDGRNPK?mode=national-rail,overground,tube,elizabeth-line,dlr,walking&timeIs=Departing",
+        "200 /Line/suffragette/Arrivals"
+      ],
+      "screenshot": "to-woodgrange-park.png"
+    },
+    {
+      "name": "to Ockendon",
+      "hash": "#to-ockendon",
+      "finished": true,
+      "question": "IS MY JOURNEY TO OCKENDON FUCKED?",
+      "answer": "MISSED IT",
+      "sub": "That was the last train, and you weren't on it. Next one's 05:32, about 5½ hours from now. Taxi or sofa, your call.",
+      "planB": "First way there: the 05:32, getting in at 06:22.",
+      "dirNote": "Auto: it's after 1pm, so heading home",
+      "route": "Woodgrange Park\nSuffragette ›\nRunning fine\nBarking\nc2c ›\nRunning fine\nOckendon",
+      "journeys": "05:21\nin 5h 27m\nwalk 11m\n›\nElizabeth line\n›\nJubilee\n›\nc2c\narr 06:22\n61 min\n\nMANOR PARK STATION: Please travel in the front 7 coaches if alighting at this station (customers with buggies should travel in the front fo… Details ›",
+      "live": "Suffragette\nWoodgrange Park to Barking\nBarking Riverside · Platform 2\n5 min\nc2c\nBarking to Ockendon\n\nNational Rail live departures ↗",
+      "netsum": "16 good\n3 with delays\n1 severe or suspended\nTap a count to see just those lines",
+      "whatWentWrong": "",
+      "errors": [],
+      "tfl": [
+        "200 /StopPoint/Search/Woodgrange%20Park?modes=national-rail,overground,tube,elizabeth-line,dlr&maxResults=8",
+        "200 /Line/Mode/national-rail,tube,overground,elizabeth-line,dlr/Status",
+        "200 /StopPoint/Search/Ockendon?modes=national-rail,overground,tube,elizabeth-line,dlr&maxResults=8",
+        "200 /Journey/JourneyResults/910GWDGRNPK/to/910GOCKENDN?mode=national-rail,overground,tube,elizabeth-line,dlr,walking&timeIs=Departing",
+        "200 /Line/suffragette/Arrivals"
+      ],
+      "screenshot": "to-ockendon.png"
+    },
+    {
+      "name": "Elsewhere: OCK to LST",
+      "hash": "#go/OCK/LST",
+      "finished": true,
+      "question": "IS MY JOURNEY TO LONDON LIVERPOOL STREET FUCKED?",
+      "answer": "A BIT",
+      "sub": "Lightly fucked. Central is moving like it's had a few. Allow extra time.",
+      "planB": "",
+      "dirNote": "Ockendon to London Liverpool Street · Reverse it · Back to my commute",
+      "route": "Ockendon\nc2c ›\nRunning fine\nLimehouse\nDLR ›\nRunning fine\nBank\nCentral ›\nDelays\n\nCentral: Minor delays due to train cancellations. Details ›\n\nLiverpool Street",
+      "journeys": "23:58\nin 4 min\nc2c\n›\nDLR\n›\nCentral\narr 00:50\n52 min\n\nCentral Line: Minor delays due to train cancellations. Details ›\n\n04:55\nin 5h 1m\nc2c\n›\nDistrict\n›\nCentral\narr 05:38\n43 min",
+      "live": "DLR\nLimehouse to Bank\nBank · Platform 4\n5 min\nCentral\nBank to Liverpool Street\nGrange Hill · Eastbound - Platform 6\n5 min\nEpping · Eastbound - Platform 6\n8 min\nEpping · Eastbound - Platform 6\n14 min\nHainault · Eastbound - Platform 6\n16 min\nEpping · Eastbound - Platform 6\n20 min\nc2c\nOckendon to Limehouse\n\nNational Rail live departures ↗",
+      "netsum": "16 good\n3 with delays\n1 severe or suspended\nTap a count to see just those lines",
+      "whatWentWrong": "",
+      "errors": [],
+      "tfl": [
+        "200 /Line/Mode/national-rail,tube,overground,elizabeth-line,dlr/Status",
+        "200 /StopPoint/Search/Ockendon?modes=national-rail,overground,tube,elizabeth-line,dlr&maxResults=8",
+        "200 /StopPoint/Search/London%20Liverpool%20Street?modes=national-rail,overground,tube,elizabeth-line,dlr&maxResults=8",
+        "200 /Journey/JourneyResults/910GOCKENDN/to/910GLIVST?mode=national-rail,overground,tube,elizabeth-line,dlr,walking&timeIs=Departing",
+        "200 /StopPoint/940GZZLULVT/Arrivals",
+        "200 /StopPoint/940GZZLUBNK/Arrivals",
+        "200 /StopPoint/940GZZDLLIM/Arrivals",
+        "200 /StopPoint/940GZZDLBNK/Arrivals"
+      ],
+      "screenshot": "elsewhere-ock-to-lst.png"
+    }
+  ]
+}
