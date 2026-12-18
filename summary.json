@@ -1,0 +1,139 @@
+{
+  "checkedAt": "18 Dec 2026, 13:17",
+  "lines": [
+    {
+      "id": "district",
+      "name": "District",
+      "statuses": [
+        {
+          "severity": 9,
+          "description": "Minor Delays",
+          "reason": "District Line: Minor delays due to an earlier track inspection at Aldgate.  "
+        }
+      ]
+    },
+    {
+      "id": "suffragette",
+      "name": "Suffragette",
+      "statuses": [
+        {
+          "severity": 10,
+          "description": "Good Service",
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "id": "c2c",
+      "name": "c2c",
+      "statuses": [
+        {
+          "severity": 10,
+          "description": "Good Service",
+          "reason": ""
+        }
+      ]
+    }
+  ],
+  "results": [
+    {
+      "name": "auto (time of day)",
+      "hash": "",
+      "finished": true,
+      "question": "IS MY JOURNEY TO OCKENDON FUCKED?",
+      "answer": "NOPE",
+      "sub": "All clear. c2c and TfL are behaving themselves for once.",
+      "planB": "",
+      "dirNote": "Auto: it's after 1pm, so heading home",
+      "route": "Woodgrange Park\nSuffragette ›\nRunning fine\nBarking\nc2c ›\nRunning fine\nOckendon",
+      "journeys": "13:38\nin 21 min\nSuffragette\n›\nc2c\narr 14:09\n31 min\n14:08\nin 51 min\nSuffragette\n›\nc2c\narr 14:39\n31 min\n14:38\nin 1h 21m\nSuffragette\n›\nc2c\narr 15:09\n31 min",
+      "live": "Suffragette\nWoodgrange Park to Barking\nBarking Riverside · Platform 2\n8 min\nBarking Riverside · Platform 2\n22 min\nBarking Riverside · Platform 2\n37 min\nBarking Riverside · Platform Unknown\n52 min\nBarking Riverside · Platform Unknown\n67 min\nc2c\nBarking to Ockendon\n\nNational Rail live departures ↗",
+      "netsum": "17 good\n2 with delays\n1 severe or suspended\nTap a count to see just those lines",
+      "whatWentWrong": "",
+      "errors": [],
+      "tfl": [
+        "200 /StopPoint/Search/Woodgrange%20Park?modes=national-rail,overground,tube,elizabeth-line,dlr&maxResults=8",
+        "200 /StopPoint/Search/Ockendon?modes=national-rail,overground,tube,elizabeth-line,dlr&maxResults=8",
+        "200 /Line/Mode/national-rail,tube,overground,elizabeth-line,dlr/Status",
+        "200 /Journey/JourneyResults/910GWDGRNPK/to/910GOCKENDN?mode=national-rail,overground,tube,elizabeth-line,dlr,walking&timeIs=Departing",
+        "200 /Line/suffragette/Arrivals"
+      ],
+      "screenshot": "auto-time-of-day-.png"
+    },
+    {
+      "name": "to Woodgrange Park",
+      "hash": "#to-woodgrange",
+      "finished": true,
+      "question": "IS MY JOURNEY TO WOODGRANGE PARK FUCKED?",
+      "answer": "NOT TODAY",
+      "sub": "All clear. c2c and TfL are behaving themselves for once.",
+      "planB": "",
+      "dirNote": "You picked this direction",
+      "route": "Ockendon\nc2c ›\nRunning fine\nBarking\nSuffragette ›\nRunning fine\nWoodgrange Park",
+      "journeys": "13:28\nin 11 min\nc2c\n›\nSuffragette\narr 13:57\n29 min\n13:54\nin 37 min\nc2c\n›\nSuffragette\narr 14:28\n34 min\n14:25\nin 1h 8m\nc2c\n›\nSuffragette\narr 14:57\n32 min",
+      "live": "Suffragette\nBarking to Woodgrange Park\nGospel Oak · Platform 8\n8 min\nGospel Oak · Platform 8\n23 min\nGospel Oak · Platform 8\n38 min\nGospel Oak · Platform 8\n53 min\nGospel Oak · Platform 8\n69 min\nc2c\nOckendon to Barking\n\nNational Rail live departures ↗",
+      "netsum": "17 good\n2 with delays\n1 severe or suspended\nTap a count to see just those lines",
+      "whatWentWrong": "",
+      "errors": [],
+      "tfl": [
+        "200 /StopPoint/Search/Ockendon?modes=national-rail,overground,tube,elizabeth-line,dlr&maxResults=8",
+        "200 /Line/Mode/national-rail,tube,overground,elizabeth-line,dlr/Status",
+        "200 /StopPoint/Search/Woodgrange%20Park?modes=national-rail,overground,tube,elizabeth-line,dlr&maxResults=8",
+        "200 /Journey/JourneyResults/910GOCKENDN/to/910GWDGRNPK?mode=national-rail,overground,tube,elizabeth-line,dlr,walking&timeIs=Departing",
+        "200 /Line/suffragette/Arrivals"
+      ],
+      "screenshot": "to-woodgrange-park.png"
+    },
+    {
+      "name": "to Ockendon",
+      "hash": "#to-ockendon",
+      "finished": true,
+      "question": "IS MY JOURNEY TO OCKENDON FUCKED?",
+      "answer": "NAH",
+      "sub": "Zero fucks required. Everything's on time-ish.",
+      "planB": "",
+      "dirNote": "Auto: it's after 1pm, so heading home",
+      "route": "Woodgrange Park\nSuffragette ›\nRunning fine\nBarking\nc2c ›\nRunning fine\nOckendon",
+      "journeys": "13:38\nin 21 min\nSuffragette\n›\nc2c\narr 14:09\n31 min\n14:08\nin 51 min\nSuffragette\n›\nc2c\narr 14:39\n31 min\n14:38\nin 1h 21m\nSuffragette\n›\nc2c\narr 15:09\n31 min",
+      "live": "Suffragette\nWoodgrange Park to Barking\nBarking Riverside · Platform 2\n6 min\nBarking Riverside · Platform 2\n21 min\nBarking Riverside · Platform 2\n36 min\nBarking Riverside · Platform Unknown\n51 min\nBarking Riverside · Platform Unknown\n66 min\nc2c\nBarking to Ockendon\n\nNational Rail live departures ↗",
+      "netsum": "17 good\n2 with delays\n1 severe or suspended\nTap a count to see just those lines",
+      "whatWentWrong": "",
+      "errors": [],
+      "tfl": [
+        "200 /Line/Mode/national-rail,tube,overground,elizabeth-line,dlr/Status",
+        "200 /StopPoint/Search/Woodgrange%20Park?modes=national-rail,overground,tube,elizabeth-line,dlr&maxResults=8",
+        "200 /StopPoint/Search/Ockendon?modes=national-rail,overground,tube,elizabeth-line,dlr&maxResults=8",
+        "200 /Journey/JourneyResults/910GWDGRNPK/to/910GOCKENDN?mode=national-rail,overground,tube,elizabeth-line,dlr,walking&timeIs=Departing",
+        "200 /Line/suffragette/Arrivals"
+      ],
+      "screenshot": "to-ockendon.png"
+    },
+    {
+      "name": "Elsewhere: OCK to LST",
+      "hash": "#go/OCK/LST",
+      "finished": true,
+      "question": "IS MY JOURNEY TO LONDON LIVERPOOL STREET FUCKED?",
+      "answer": "ISH",
+      "sub": "Fucked-ish. Central is dragging its feet. Allow extra time.",
+      "planB": "",
+      "dirNote": "Ockendon to London Liverpool Street · Reverse it · Back to my commute",
+      "route": "Ockendon\nc2c ›\nRunning fine\nWest Ham\nHammersmith & City ›\nRunning fine\nMile End\nCentral ›\nDelays\n\nCentral: Minor delays due to train cancellations. Details ›\n\nLiverpool Street",
+      "journeys": "13:28\nin 11 min\nc2c\n›\nHammersmith & City\n›\nCentral\narr 14:11\n43 min\n\nCentral Line: Minor delays due to train cancellations. Details ›\n\n13:54\nin 37 min\nc2c\n›\nDistrict\n›\nCentral\narr 14:34\n40 min\n\nDistrict Line: Minor delays due to an earlier track inspection at Aldgate. Details ›\n\n14:25\nin 1h 8m\nc2c\n›\nDistrict\n›\nCentral\narr 15:04\n39 min\n\nDistrict Line: Minor delays due to an earlier track inspection at Aldgate. Details ›",
+      "live": "Hammersmith & City\nWest Ham to Mile End\nHammersmith · Westbound - Platform 1\n2 min\nHammersmith · Westbound - Platform 1\n12 min\nCheck front of train · Westbound - Platform 1\n17 min\nCentral\nMile End to Liverpool Street\nNorth Acton · Westbound - Platform 1\n6 min\nEaling Broadway · Westbound - Platform 1\n8 min\nWest Ruislip · Westbound - Platform 1\n12 min\nNorth Acton · Westbound - Platform 1\n14 min\nEaling Broadway · Westbound - Platform 1\n16 min\nc2c\nOckendon to West Ham\n\nNational Rail live departures ↗",
+      "netsum": "17 good\n2 with delays\n1 severe or suspended\nTap a count to see just those lines",
+      "whatWentWrong": "",
+      "errors": [],
+      "tfl": [
+        "200 /StopPoint/Search/Ockendon?modes=national-rail,overground,tube,elizabeth-line,dlr&maxResults=8",
+        "200 /StopPoint/Search/London%20Liverpool%20Street?modes=national-rail,overground,tube,elizabeth-line,dlr&maxResults=8",
+        "200 /Line/Mode/national-rail,tube,overground,elizabeth-line,dlr/Status",
+        "200 /Journey/JourneyResults/910GOCKENDN/to/910GLIVST?mode=national-rail,overground,tube,elizabeth-line,dlr,walking&timeIs=Departing",
+        "200 /StopPoint/940GZZLUWHM/Arrivals",
+        "200 /StopPoint/940GZZLULVT/Arrivals",
+        "200 /StopPoint/940GZZLUMED/Arrivals",
+        "200 /StopPoint/940GZZLUMED/Arrivals"
+      ],
+      "screenshot": "elsewhere-ock-to-lst.png"
+    }
+  ]
+}
