@@ -1,0 +1,149 @@
+{
+  "checkedAt": "25 Dec 2026, 14:15",
+  "lines": [
+    {
+      "id": "district",
+      "name": "District",
+      "statuses": [
+        {
+          "severity": 4,
+          "description": "Planned Closure",
+          "reason": "LONDON UNDERGROUND: Christmas Day, 25 December, no service on any line. Services resume on Boxing Day morning to a revised Sunday timetable. No Night Tube services operate on Christmas Eve or Boxing Day."
+        }
+      ]
+    },
+    {
+      "id": "suffragette",
+      "name": "Suffragette",
+      "statuses": [
+        {
+          "severity": 4,
+          "description": "Planned Closure",
+          "reason": "SUFFRAGETTE LINE: Christmas Day, 25 December, and Boxing Day, 26 December, no service on the line. Services resume on Sunday 27 December to a revised Sunday timetable."
+        }
+      ]
+    },
+    {
+      "id": "c2c",
+      "name": "c2c",
+      "statuses": [
+        {
+          "severity": 20,
+          "description": "No Service",
+          "reason": "http://www.nationalrail.co.uk/"
+        }
+      ]
+    }
+  ],
+  "results": [
+    {
+      "name": "auto (time of day)",
+      "hash": "",
+      "finished": true,
+      "question": "IS MY JOURNEY TO OCKENDON FUCKED?",
+      "answer": "YES",
+      "sub": "Thoroughly fucked. Suffragette between Woodgrange Park and Barking is having a full meltdown.",
+      "planB": "Plan B: leave 04:36, arrive 07:07 on the bus 474, then bus SL2, then bus SL12, then bus 372, then bus 370, with a 10-minute walk.",
+      "dirNote": "Auto: it's after 1pm, so heading home",
+      "route": "Woodgrange Park\nSuffragette ›\nFucked\n\nSuffragette: Christmas Day, 25 December, and Boxing Day, 26 December, no service on the line. Services resume on Sunday 27 December to a revised Sunday timetable. Details ›\n\nBarking\nc2c ›\nRunning fine\nOckendon",
+      "journeys": "04:36\nin 14h 21m\nwalk 5m\n›\nBus 474\n›\nwalk 10m\n›\nBus SL2\n›\nBus SL12\n›\nBus 372\n›\nBus 370\n›\nwalk 5m\narr 07:07\n151 min\n\nBOXING DAY FIRST BUSES: Route 474: 0340 Manor Park to Canning Town, Barking Road; 0355 Canning Town, Barking Road to Manor Park Details ›\n\n06:00\nin 15h 45m\nBus 86\n›\nBus 370\n›\nwalk 5m\narr 07:17\n77 min\n06:15\nin 16h 0m\nBus 86\n›\nBus 370\n›\nwalk 5m\narr 07:37\n82 min",
+      "live": "Suffragette\nWoodgrange Park to Barking\n\nNo trains: Suffragette has planned closure.\n\nc2c\nBarking to Ockendon\n\nNational Rail live departures ↗",
+      "netsum": "1 good\n19 severe or suspended\nTap a count to see just those lines",
+      "whatWentWrong": "/Journey/JourneyResults/910GWDGRNPK/to/910GOCKENDN?mode=national-rail,overground,tube,elizabeth-line,dlr,walking&timeIs=Departing → 404 No journey found for your inputs.",
+      "errors": [
+        "Failed to load resource: the server responded with a status of 404 ()"
+      ],
+      "tfl": [
+        "200 /StopPoint/Search/Woodgrange%20Park?modes=national-rail,overground,tube,elizabeth-line,dlr&maxResults=8",
+        "200 /StopPoint/Search/Ockendon?modes=national-rail,overground,tube,elizabeth-line,dlr&maxResults=8",
+        "200 /Line/Mode/national-rail,tube,overground,elizabeth-line,dlr/Status",
+        "404 /Journey/JourneyResults/910GWDGRNPK/to/910GOCKENDN?mode=national-rail,overground,tube,elizabeth-line,dlr,walking&timeIs=Departing",
+        "200 /Journey/JourneyResults/910GWDGRNPK/to/910GOCKENDN?timeIs=Departing",
+        "200 /Line/suffragette/Arrivals"
+      ],
+      "screenshot": "auto-time-of-day-.png"
+    },
+    {
+      "name": "to Woodgrange Park",
+      "hash": "#to-woodgrange",
+      "finished": true,
+      "question": "IS MY JOURNEY TO WOODGRANGE PARK FUCKED?",
+      "answer": "UTTERLY",
+      "sub": "Absolutely fucked. Suffragette has given up between Barking and Woodgrange Park.",
+      "planB": "Plan B: leave 06:37, arrive 07:51 on the bus 370, then bus 86, with a 5-minute walk.",
+      "dirNote": "You picked this direction",
+      "route": "Ockendon\nc2c ›\nRunning fine\nBarking\nSuffragette ›\nFucked\n\nSuffragette: Christmas Day, 25 December, and Boxing Day, 26 December, no service on the line. Services resume on Sunday 27 December to a revised Sunday timetable. Details ›\n\nWoodgrange Park",
+      "journeys": "06:37\nin 16h 22m\nwalk 5m\n›\nBus 370\n›\nBus 86\narr 07:51\n74 min\n06:57\nin 16h 42m\nwalk 5m\n›\nBus 370\n›\nBus 86\narr 08:09\n72 min\n07:17\nin 17h 2m\nwalk 5m\n›\nBus 370\n›\nBus 86\narr 08:33\n76 min",
+      "live": "Suffragette\nBarking to Woodgrange Park\n\nNo trains: Suffragette has planned closure.\n\nc2c\nOckendon to Barking\n\nNational Rail live departures ↗",
+      "netsum": "1 good\n19 severe or suspended\nTap a count to see just those lines",
+      "whatWentWrong": "/Journey/JourneyResults/910GOCKENDN/to/910GWDGRNPK?mode=national-rail,overground,tube,elizabeth-line,dlr,walking&timeIs=Departing → 404 No journey found for your inputs.",
+      "errors": [
+        "Failed to load resource: the server responded with a status of 404 ()"
+      ],
+      "tfl": [
+        "200 /StopPoint/Search/Ockendon?modes=national-rail,overground,tube,elizabeth-line,dlr&maxResults=8",
+        "200 /Line/Mode/national-rail,tube,overground,elizabeth-line,dlr/Status",
+        "200 /StopPoint/Search/Woodgrange%20Park?modes=national-rail,overground,tube,elizabeth-line,dlr&maxResults=8",
+        "404 /Journey/JourneyResults/910GOCKENDN/to/910GWDGRNPK?mode=national-rail,overground,tube,elizabeth-line,dlr,walking&timeIs=Departing",
+        "200 /Journey/JourneyResults/910GOCKENDN/to/910GWDGRNPK?timeIs=Departing",
+        "200 /Line/suffragette/Arrivals"
+      ],
+      "screenshot": "to-woodgrange-park.png"
+    },
+    {
+      "name": "to Ockendon",
+      "hash": "#to-ockendon",
+      "finished": true,
+      "question": "IS MY JOURNEY TO OCKENDON FUCKED?",
+      "answer": "ROYALLY",
+      "sub": "Proper fucked. Kiss your evening goodbye, because Suffragette is broken between Woodgrange Park and Barking.",
+      "planB": "Plan B: leave 04:36, arrive 07:07 on the bus 474, then bus SL2, then bus SL12, then bus 372, then bus 370, with a 10-minute walk.",
+      "dirNote": "Auto: it's after 1pm, so heading home",
+      "route": "Woodgrange Park\nSuffragette ›\nFucked\n\nSuffragette: Christmas Day, 25 December, and Boxing Day, 26 December, no service on the line. Services resume on Sunday 27 December to a revised Sunday timetable. Details ›\n\nBarking\nc2c ›\nClosed\n\nc2c: National Rail notice ↗ Details ›\n\nOckendon",
+      "journeys": "04:36\nin 14h 21m\nwalk 5m\n›\nBus 474\n›\nwalk 10m\n›\nBus SL2\n›\nBus SL12\n›\nBus 372\n›\nBus 370\n›\nwalk 5m\narr 07:07\n151 min\n\nBOXING DAY FIRST BUSES: Route 474: 0340 Manor Park to Canning Town, Barking Road; 0355 Canning Town, Barking Road to Manor Park Details ›\n\n06:00\nin 15h 45m\nBus 86\n›\nBus 370\n›\nwalk 5m\narr 07:17\n77 min\n06:15\nin 16h 0m\nBus 86\n›\nBus 370\n›\nwalk 5m\narr 07:37\n82 min",
+      "live": "Suffragette\nWoodgrange Park to Barking\n\nNo trains: Suffragette has planned closure.\n\nc2c\nBarking to Ockendon\n\nNational Rail live departures ↗",
+      "netsum": "19 severe or suspended\n1 closed\nTap a count to see just those lines",
+      "whatWentWrong": "/Journey/JourneyResults/910GWDGRNPK/to/910GOCKENDN?mode=national-rail,overground,tube,elizabeth-line,dlr,walking&timeIs=Departing → 404 No journey found for your inputs.",
+      "errors": [
+        "Failed to load resource: the server responded with a status of 404 ()"
+      ],
+      "tfl": [
+        "200 /StopPoint/Search/Woodgrange%20Park?modes=national-rail,overground,tube,elizabeth-line,dlr&maxResults=8",
+        "200 /StopPoint/Search/Ockendon?modes=national-rail,overground,tube,elizabeth-line,dlr&maxResults=8",
+        "200 /Line/Mode/national-rail,tube,overground,elizabeth-line,dlr/Status",
+        "404 /Journey/JourneyResults/910GWDGRNPK/to/910GOCKENDN?mode=national-rail,overground,tube,elizabeth-line,dlr,walking&timeIs=Departing",
+        "200 /Journey/JourneyResults/910GWDGRNPK/to/910GOCKENDN?timeIs=Departing",
+        "200 /Line/suffragette/Arrivals"
+      ],
+      "screenshot": "to-ockendon.png"
+    },
+    {
+      "name": "Elsewhere: OCK to LST",
+      "hash": "#go/OCK/LST",
+      "finished": true,
+      "question": "IS MY JOURNEY TO LONDON LIVERPOOL STREET FUCKED?",
+      "answer": "YEP",
+      "sub": "It's a shitshow. Central has fallen over between Newbury Park and Liverpool Street.",
+      "planB": "",
+      "dirNote": "Ockendon to London Liverpool Street · Reverse it · Back to my commute",
+      "route": "West Road / The Green\n370\nNo live status\nRomford\nsl12\nNo live status\nNewbury Park\nCentral ›\nFucked\n\nCentral: Christmas Day, 25 December, no service on any line. Services resume on Boxing Day morning to a revised Sunday timetable. No Night Tube services operate on Christmas Eve or Boxing Day. Details ›\n\nLiverpool Street",
+      "journeys": "06:37\nin 16h 22m\nwalk 5m\n›\nBus 370\n›\nBus SL12\n›\nCentral\narr 08:17\n100 min\n06:57\nin 16h 42m\nwalk 5m\n›\nBus 370\n›\nBus SL12\n›\nCentral\narr 08:31\n94 min\n07:17\nin 17h 2m\nwalk 5m\n›\nBus 370\n›\nBus SL12\n›\nCentral\narr 08:44\n87 min",
+      "live": "Central\nNewbury Park to Liverpool Street\n\nNo trains: Central has planned closure.",
+      "netsum": "1 good\n19 severe or suspended\nTap a count to see just those lines",
+      "whatWentWrong": "/Journey/JourneyResults/910GOCKENDN/to/910GLIVST?mode=national-rail,overground,tube,elizabeth-line,dlr,walking&timeIs=Departing → 404 No journey found for your inputs.",
+      "errors": [
+        "Failed to load resource: the server responded with a status of 404 ()"
+      ],
+      "tfl": [
+        "200 /Line/Mode/national-rail,tube,overground,elizabeth-line,dlr/Status",
+        "200 /StopPoint/Search/Ockendon?modes=national-rail,overground,tube,elizabeth-line,dlr&maxResults=8",
+        "200 /StopPoint/Search/London%20Liverpool%20Street?modes=national-rail,overground,tube,elizabeth-line,dlr&maxResults=8",
+        "404 /Journey/JourneyResults/910GOCKENDN/to/910GLIVST?mode=national-rail,overground,tube,elizabeth-line,dlr,walking&timeIs=Departing",
+        "200 /Journey/JourneyResults/910GOCKENDN/to/910GLIVST?timeIs=Departing",
+        "200 /StopPoint/940GZZLUNBP/Arrivals",
+        "200 /StopPoint/940GZZLULVT/Arrivals"
+      ],
+      "screenshot": "elsewhere-ock-to-lst.png"
+    }
+  ]
+}
